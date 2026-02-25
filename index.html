@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Little Lemon is a family-owned Mediterranean restaurant in Chicago serving authentic Italian, Greek, and Turkish cuisine. Reserve your table today."
+    />
+    <meta name="author" content="Little Lemon" />
+
+    <meta
+      property="og:title"
+      content="Little Lemon | Mediterranean Restaurant in Chicago"
+    />
+    <meta
+      property="og:description"
+      content="Authentic Italian, Greek & Turkish flavors in the heart of Chicago. Book your table today."
+    />
+    <meta
+      property="og:image"
+      content="https://www.littlelemonchicago.com/images/og-image.jpg"
+    />
+    <meta property="og:url" content="https://www.littlelemonchicago.com/" />
+    <meta property="og:type" content="website" />
+
+    <title>Little Lemon | Mediterranean Restaurant in Chicago</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Karla:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="canonical" href="https://www.littlelemonchicago.com/" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="./images/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+    <link rel="shortcut icon" href="./images/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./images/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <header class="header nav-open">
+      <nav class="nav">
+        <div class="logo">
+          <a href="#home">
+            <img
+              src="./images/logo-header.png"
+              alt="Little Lemon Mediterranean Restaurant Chicago logo"
+            />
+          </a>
+        </div>
+
+        <ul class="main-nav">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#menu">Menu</a></li>
+          <li><a class="nav-link" href="#reservations">Reservations</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <button type="button" class="btn-mobile-nav">
+          <span class="icon-mobile-nav open">☰</span>
+          <span class="icon-mobile-nav close">✕</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h1>Little Lemon</h1>
+          <h2>Chicago</h2>
+          <p>
+            A family-owned Mediterranean restaurant where traditional recipes
+            meet modern culinary artistry. Experience the authentic flavors of
+            Italy, Greece, and Turkey in the heart of Chicago.
+          </p>
+          <a href="#reservations" class="cta-button">Reserve a Table</a>
+        </div>
+        <div class="hero-image">
+          <img
+            src="./images/hero.webp"
+            alt="Mediterranean cuisine"
+            class="hero-img"
+            loading="eager"
+          />
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="about-images">
+          <img
+            src="./images/about/about-img.webp"
+            alt="Mario and Adrian"
+            loading="lazy"
+          />
+          <img
+            src="./images/about/about-img2.webp"
+            alt="Family recipes"
+            loading="lazy"
+          />
+        </div>
+        <div class="about-content">
+          <h2>Our Story</h2>
+          <h3>Two Brothers, One Dream</h3>
+          <p>
+            Little Lemon was born from the shared passion of two Italian
+            brothers, Mario and Adrian, who crossed the Atlantic to bring the
+            authentic flavors of the Mediterranean to Chicago.
+          </p>
+          <p>
+            Mario, drawing from his extensive experience as a chef in Italy and
+            cherished family recipes passed down through generations, crafts
+            each dish with love and precision. Adrian handles the creative
+            vision, expanding our menu to celebrate not just Italian cuisine,
+            but the rich culinary traditions of Greece and Turkey as well.
+          </p>
+          <p>
+            Our rustic, relaxed atmosphere and thoughtfully curated seasonal
+            menu of 12-15 rotating dishes make Little Lemon the perfect
+            destination for any time of day.
+          </p>
+        </div>
+      </section>
+
+      <section id="menu" class="menu-highlights">
+        <div class="menu-header">
+          <h2>This Week's Specials</h2>
+          <p>
+            Our menu rotates seasonally to bring you the freshest ingredients
+            and most authentic Mediterranean flavors
+          </p>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <img
+              src="./images/menu/menu-img1.webp"
+              alt="Greek Salad"
+              loading="lazy"
+            />
+            <div class="menu-card-content">
+              <div class="menu-card-header">
+                <h3>Greek Salad</h3>
+                <span class="price">$12.99</span>
+              </div>
+              <p>
+                Fresh vegetables, olives, and feta cheese dressed with our
+                signature olive oil and herb blend.
+              </p>
+              <a href="#order" class="order-link">Order for delivery</a>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="./images/menu/menu-img2.webp"
+              alt="Bruschetta"
+              loading="lazy"
+            />
+            <div class="menu-card-content">
+              <div class="menu-card-header">
+                <h3>Bruschetta</h3>
+                <span class="price">$7.99</span>
+              </div>
+              <p>
+                Grilled bread topped with fresh tomatoes, garlic, basil, and a
+                drizzle of aged balsamic.
+              </p>
+              <a href="#order" class="order-link">Order for delivery</a>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="./images/menu/menu-img3.webp"
+              alt="Lemon Dessert"
+              loading="lazy"
+            />
+            <div class="menu-card-content">
+              <div class="menu-card-header">
+                <h3>Lemon Cake</h3>
+                <span class="price">$5.99</span>
+              </div>
+              <p>
+                Our signature dessert - a moist lemon cake with citrus glaze and
+                fresh whipped cream.
+              </p>
+              <a href="#order" class="order-link">Order for delivery</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="full-menu" class="full-menu">
+        <div class="menu-intro">
+          <h2>Our Complete Menu</h2>
+          <p>
+            Explore our seasonal selection of Mediterranean dishes, crafted with
+            love and tradition
+          </p>
+        </div>
+
+        <div class="menu-categories">
+          <button class="menu-tab active" data-category="breakfast">
+            Breakfast
+          </button>
+          <button class="menu-tab" data-category="lunch">Lunch</button>
+          <button class="menu-tab" data-category="dinner">Dinner</button>
+          <button class="menu-tab" data-category="dessert">Dessert</button>
+        </div>
+
+        <div class="menu-content">
+          <!-- Breakfast Menu -->
+          <div class="menu-category active" id="breakfast">
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Mediterranean Breakfast Bowl</h3>
+                  <span class="item-price">$14.99</span>
+                </div>
+                <p class="item-description">
+                  Poached eggs, hummus, roasted tomatoes, olives, feta, and
+                  fresh herbs on warm pita
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Turkish Menemen</h3>
+                  <span class="item-price">$12.99</span>
+                </div>
+                <p class="item-description">
+                  Scrambled eggs with tomatoes, peppers, and Turkish spices,
+                  served with crusty bread
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Greek Yogurt Parfait</h3>
+                  <span class="item-price">$9.99</span>
+                </div>
+                <p class="item-description">
+                  Thick Greek yogurt layered with honey, walnuts, and seasonal
+                  fresh fruit
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Italian Frittata</h3>
+                  <span class="item-price">$13.99</span>
+                </div>
+                <p class="item-description">
+                  Baked egg dish with seasonal vegetables, herbs, and
+                  Parmigiano-Reggiano
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Lemon Ricotta Pancakes</h3>
+                  <span class="item-price">$11.99</span>
+                </div>
+                <p class="item-description">
+                  Fluffy pancakes with lemon zest, ricotta, and fresh berry
+                  compote
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lunch Menu -->
+          <div class="menu-category" id="lunch">
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Classic Greek Salad</h3>
+                  <span class="item-price">$12.99</span>
+                </div>
+                <p class="item-description">
+                  Tomatoes, cucumbers, olives, red onion, feta, oregano, and
+                  olive oil dressing
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Lamb Gyro Wrap</h3>
+                  <span class="item-price">$15.99</span>
+                </div>
+                <p class="item-description">
+                  Seasoned lamb, tzatziki, tomatoes, onions, and lettuce in warm
+                  pita bread
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Caprese Panini</h3>
+                  <span class="item-price">$13.99</span>
+                </div>
+                <p class="item-description">
+                  Fresh mozzarella, tomatoes, basil, and balsamic glaze on
+                  grilled ciabatta
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Falafel Plate</h3>
+                  <span class="item-price">$14.99</span>
+                </div>
+                <p class="item-description">
+                  Crispy chickpea fritters with hummus, tahini, tabbouleh, and
+                  warm pita
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Pasta Primavera</h3>
+                  <span class="item-price">$16.99</span>
+                </div>
+                <p class="item-description">
+                  Fresh seasonal vegetables tossed with penne in a light herb
+                  and olive oil sauce
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Mediterranean Flatbread</h3>
+                  <span class="item-price">$13.99</span>
+                </div>
+                <p class="item-description">
+                  Wood-fired flatbread topped with roasted vegetables, goat
+                  cheese, and arugula
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dinner Menu -->
+          <div class="menu-category" id="dinner">
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Osso Buco Milanese</h3>
+                  <span class="item-price">$32.99</span>
+                </div>
+                <p class="item-description">
+                  Slow-braised veal shanks with saffron risotto and gremolata -
+                  Mario's family recipe
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Moussaka</h3>
+                  <span class="item-price">$24.99</span>
+                </div>
+                <p class="item-description">
+                  Layered eggplant, spiced lamb, béchamel sauce, baked to golden
+                  perfection
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Grilled Branzino</h3>
+                  <span class="item-price">$28.99</span>
+                </div>
+                <p class="item-description">
+                  Whole Mediterranean sea bass with lemon, herbs, and roasted
+                  vegetables
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Lamb Kleftiko</h3>
+                  <span class="item-price">$29.99</span>
+                </div>
+                <p class="item-description">
+                  Slow-roasted lamb shoulder with potatoes, garlic, and
+                  Mediterranean herbs
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Seafood Linguine</h3>
+                  <span class="item-price">$26.99</span>
+                </div>
+                <p class="item-description">
+                  Fresh shrimp, mussels, and clams in a white wine and tomato
+                  sauce
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Chicken Souvlaki</h3>
+                  <span class="item-price">$22.99</span>
+                </div>
+                <p class="item-description">
+                  Marinated grilled chicken skewers with lemon potatoes,
+                  tzatziki, and Greek salad
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Eggplant Parmigiana</h3>
+                  <span class="item-price">$21.99</span>
+                </div>
+                <p class="item-description">
+                  Breaded eggplant layered with marinara, mozzarella, and
+                  Parmesan cheese
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Ribeye Tagliata</h3>
+                  <span class="item-price">$34.99</span>
+                </div>
+                <p class="item-description">
+                  Sliced grilled ribeye with arugula, cherry tomatoes, Parmesan,
+                  and balsamic
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dessert Menu -->
+          <div class="menu-category" id="dessert">
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Signature Lemon Cake</h3>
+                  <span class="item-price">$8.99</span>
+                </div>
+                <p class="item-description">
+                  Our famous moist lemon cake with citrus glaze and fresh
+                  whipped cream
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Tiramisu</h3>
+                  <span class="item-price">$9.99</span>
+                </div>
+                <p class="item-description">
+                  Classic Italian dessert with espresso-soaked ladyfingers and
+                  mascarpone cream
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Baklava</h3>
+                  <span class="item-price">$7.99</span>
+                </div>
+                <p class="item-description">
+                  Layers of phyllo pastry filled with chopped nuts and honey
+                  syrup
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Panna Cotta</h3>
+                  <span class="item-price">$8.99</span>
+                </div>
+                <p class="item-description">
+                  Silky vanilla custard topped with seasonal berry compote
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Greek Loukoumades</h3>
+                  <span class="item-price">$8.99</span>
+                </div>
+                <p class="item-description">
+                  Warm honey-drizzled doughnut holes with cinnamon and crushed
+                  walnuts
+                </p>
+              </div>
+
+              <div class="menu-item">
+                <div class="item-header">
+                  <h3>Affogato</h3>
+                  <span class="item-price">$7.99</span>
+                </div>
+                <p class="item-description">
+                  Vanilla gelato "drowned" in a shot of hot espresso
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="testimonials">
+        <div class="testimonials-container">
+          <div class="testimonials-content">
+            <h2>What Our Guests Say</h2>
+
+            <div class="testimonial-list">
+              <div class="testimonial-item">
+                <div class="reviewer-info">
+                  <div class="reviewer-avatar">
+                    <img
+                      src="./images/review/review-img1.webp"
+                      alt="Jennifer Davis"
+                      class="review-img"
+                      loading="lazy"
+                    />
+                  </div>
+
+                  <div class="reviewer-details">
+                    <div class="reviewer-name">Jennifer Davis</div>
+                    <div class="stars">★★★★★</div>
+                  </div>
+                </div>
+                <p>
+                  "Absolutely incredible! The pasta reminded me of my trip to
+                  Rome. Mario's recipes are authentic and delicious."
+                </p>
+              </div>
+
+              <div class="testimonial-item">
+                <div class="reviewer-info">
+                  <div class="reviewer-avatar">
+                    <img
+                      src="./images/review/review-img2.webp"
+                      alt="Micheal Kim"
+                      class="review-img"
+                      loading="lazy"
+                    />
+                  </div>
+
+                  <div class="reviewer-details">
+                    <div class="reviewer-name">Micheal Kim</div>
+                    <div class="stars">★★★★★</div>
+                  </div>
+                </div>
+                <p>
+                  "Best Mediterranean food in Chicago! The atmosphere is warm
+                  and welcoming, perfect for family dinners."
+                </p>
+              </div>
+
+              <div class="testimonial-item">
+                <div class="reviewer-info">
+                  <div class="reviewer-avatar">
+                    <img
+                      src="./images/review/review-img3.webp"
+                      alt="Sarah Patel"
+                      class="review-img"
+                      loading="lazy"
+                    />
+                  </div>
+
+                  <div class="reviewer-details">
+                    <div class="reviewer-name">Sarah Patel</div>
+                    <div class="stars">★★★★★</div>
+                  </div>
+                </div>
+                <p>
+                  "The seasonal menu keeps me coming back. Every dish is
+                  prepared with such care and attention to detail."
+                </p>
+              </div>
+
+              <div class="testimonial-item">
+                <div class="reviewer-info">
+                  <div class="reviewer-avatar">
+                    <img
+                      src="./images/review/review-img4.webp"
+                      alt="Robert Johnson"
+                      class="review-img"
+                      loading="lazy"
+                    />
+                  </div>
+
+                  <div class="reviewer-details">
+                    <div class="reviewer-name">Robert Johnson</div>
+                    <div class="stars">★★★★★</div>
+                  </div>
+                </div>
+                <p>
+                  "Little Lemon is our go-to spot! Great food, reasonable
+                  prices, and the owners really care about their guests."
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonials-gallery">
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery1.webp"
+                alt="Greek Salad"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery2.webp"
+                alt="Grilled Fish"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery3.webp"
+                alt="Mediterranean Platter"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery4.webp"
+                alt="Fresh Ingredients"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery5.webp"
+                alt="Chef cooking"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery6.webp"
+                alt="Pasta dish"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery7.webp"
+                alt="Healthy bowl"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery8.webp"
+                alt="Fresh salad"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery9.webp"
+                alt="Dessert"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery10.webp"
+                alt="Lamb dish"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery11.webp"
+                alt="Bruschetta"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="./images/gallery/gallery12.webp"
+                alt="Lemon cake"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reservations" class="reservations">
+        <div class="reservations-container">
+          <div class="reservations-info-panel">
+            <span class="reservations-tag">Book a Table</span>
+            <h2>Reserve Your <em>Experience</em></h2>
+            <p>
+              Join us for an unforgettable Mediterranean dining experience.
+              Whether it's a quiet dinner for two or a family celebration, we'd
+              love to have you.
+            </p>
+            <div class="reservations-details">
+              <div class="info-item">
+                <div class="info-icon">🕐</div>
+                <div class="info-text">
+                  <strong>Opening Hours</strong>
+                  <span>Mon–Fri: 11am – 10pm</span>
+                  <span>Sat–Sun: 10am – 11pm</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div class="info-text">
+                  <strong>Location</strong>
+                  <span>123 Main Street</span>
+                  <span>Chicago, IL 60601</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon">📞</div>
+                <div class="info-text">
+                  <strong>Phone</strong>
+                  <span>(312) 555-0123</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reservations-form-wrap">
+            <form class="reservations-form" onsubmit="handleReservation(event)">
+              <h3>Make a Reservation</h3>
+
+              <div class="form-group">
+                <label for="res-name">Full Name</label>
+                <input
+                  type="text"
+                  id="res-name"
+                  placeholder="e.g. Mario Rossi"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="res-email">Email Address</label>
+                <input
+                  type="email"
+                  id="res-email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-date">Date</label>
+                  <input type="date" id="res-date" required />
+                </div>
+                <div class="form-group">
+                  <label for="res-time">Time</label>
+                  <input
+                    type="time"
+                    id="res-time"
+                    min="10:00"
+                    max="22:00"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Number of Guests</label>
+                <div class="guests-selector">
+                  <button
+                    type="button"
+                    class="guests-btn"
+                    onclick="changeGuests(-1)"
+                  >
+                    −
+                  </button>
+                  <span id="guests-count">2</span>
+                  <button
+                    type="button"
+                    class="guests-btn"
+                    onclick="changeGuests(1)"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="res-notes"
+                  >Special Requests
+                  <span class="optional">(optional)</span></label
+                >
+                <textarea
+                  id="res-notes"
+                  rows="3"
+                  placeholder="Dietary requirements, special occasions, seating preferences..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="reserve-btn">
+                Confirm Reservation
+              </button>
+
+              <div
+                id="reservation-success"
+                class="success-message"
+                style="display: none"
+              >
+                🎉 Thank you! Your reservation has been received. We'll confirm
+                via email shortly.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content" id="contact">
+        <div>
+          <div class="footer-logo">
+            <a href="#home">
+              <img
+                src="./images/logo-footer.png"
+                alt="Little Lemon Mediterranean Restaurant Chicago logo"
+                loading="lazy"
+              />
+            </a>
+          </div>
+
+          <p class="footer-description">
+            Family-owned Mediterranean restaurant bringing authentic Italian,
+            Greek, and Turkish flavors to Chicago since 2020.
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:312-555-0123">(312) 555-0123</a></li>
+            <li>
+              <a
+                href="/cdn-cgi/l/email-protection#0960676f664965607d7d656c656c646667276a6664"
+                ><span
+                  class="__cf_email__"
+                  data-cfemail="cfa6a1a9a08fa3a6bbbba3aaa3aaa2a0a1e1aca0a2"
+                  >[email&#160;protected]</span
+                ></a
+              >
+            </li>
+            <li>123 Main Street<br />Chicago, IL 60601</li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Hours</h4>
+          <ul>
+            <li>Monday - Friday<br />11:00 AM - 10:00 PM</li>
+            <li>Saturday - Sunday<br />10:00 AM - 11:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 Little Lemon. All rights reserved. | Designed with ❤️ in
+          Chicago
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
